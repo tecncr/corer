@@ -99,6 +99,14 @@ flatpak run com.tecncr.Corer
 Use `com.tecncr.Corer.Devel.json` for a development build that installs next
 to the stable one with its own icon and ID.
 
+The app icon's source is `data/com.tecncr.Corer.Source.svg`. After exporting
+`data/com.tecncr.Corer.svg` from it, generate the development icon with
+`build-aux/make-devel-icon.py data/com.tecncr.Corer.svg data/com.tecncr.Corer.Devel.svg`
+instead of exporting that one too. Copy both into
+`data/icons/hicolor/scalable/apps/`. Icon tools tend to export masks as
+embedded bitmaps, which launchers that render icons with Qt draw as a black
+square. The script refuses an input that contains one.
+
 Local builds follow Flatpak's convention and put translations in a separate
 `com.tecncr.Corer.Locale` extension. Only the languages in
 `flatpak config --user languages` get installed, so run

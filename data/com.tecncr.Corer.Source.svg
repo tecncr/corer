@@ -795,49 +795,6 @@
          offset="1"
          id="stop10" />
     </linearGradient>
-    <filter
-       id="c-5"
-       x="0"
-       y="0"
-       width="1"
-       height="1">
-      <feColorMatrix
-         in="SourceGraphic"
-         values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"
-         id="feColorMatrix10" />
-    </filter>
-    <mask
-       maskUnits="userSpaceOnUse"
-       id="mask2">
-      <g
-         id="g4"
-         transform="matrix(1.3483171,0,0,1.3483171,-14.022741,-218.69743)">
-        <g
-           filter="url(#c)"
-           id="g3"
-           style="filter:url(#c-5)"
-           transform="matrix(0.74166529,0,0,0.74166529,10.40018,162.20029)">
-          <rect
-             width="128"
-             height="128"
-             fill-opacity="0.5"
-             id="rect3"
-             x="0"
-             y="0" />
-        </g>
-      </g>
-    </mask>
-    <clipPath
-       clipPathUnits="userSpaceOnUse"
-       id="clipPath4">
-      <rect
-         width="192"
-         height="152"
-         id="rect4"
-         x="1.1011037e-06"
-         y="-4.2266583e-06"
-         style="stroke-width:1" />
-    </clipPath>
   </defs>
   <sodipodi:namedview
      stroke="#ef2929"
@@ -2641,52 +2598,11 @@
          fill="#222222"
          id="path161112"
          style="fill:#222222;fill-opacity:1" />
-      <filter
-         id="a"
-         height="1"
-         width="1"
-         x="0"
-         y="0">
-        <feColorMatrix
-           in="SourceGraphic"
-           type="matrix"
-           values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"
-           id="feColorMatrix161671" />
-      </filter>
-      <mask
-         id="b">
-        <g
-           filter="url(#a)"
-           id="g161676">
-          <path
-             d="m 0 0 h 16 v 16 h -16 z"
-             fill-opacity="0.3"
-             id="path161674" />
-        </g>
-      </mask>
-      <clipPath
-         id="c">
-        <path
-           d="m 0 0 h 1600 v 1200 h -1600 z"
-           id="path161679" />
-      </clipPath>
       <path
          d="m 267,194 c -1,0 -1,1 -1,1 v 1 h -1 c 0,0 -0.70703,-0.0156 -1.44921,0.35547 C 262.8125,196.72266 262,197.66406 262,199 v 8 c 0,0 -0.0156,0.70703 0.35547,1.44531 C 262.72657,209.18359 263.66797,210 265,210 h 3 c 0.55079,0 1,-0.44922 1,-1 0,-0.55469 -0.44921,-1 -1,-1 h -3 c -0.55468,0 -1,-0.44531 -1,-1 v -8 c 0,-0.55469 0.44532,-1 1,-1 h 6 c 0.55469,0 1,0.44531 1,1 h 2 c 0,-1.33594 -0.8125,-2.27734 -1.55078,-2.64453 C 271.70704,195.98437 271,196 271,196 h -1 v -1 c 0,-1 -1,-1 -1,-1 z m 5,6 c -1.93359,0.27344 -2.72265,2.89453 -3,4 h -2 c -0.55078,0 -1,0.44531 -1,1 0,0.55078 0.44922,1 1,1 h 2 c 0.27735,1.10156 1.06641,3.72266 3,4 h 2 c 0,0 1,0 1,-1 v -1 h 3 v -2 h -3 v -2 h 3 v -2 h -3 v -1 c 0,0 0,-1 -1,-1 z m 0,0"
          fill="#2e3434"
          id="path161682"
          style="fill:#222222;fill-opacity:1" />
-      <g
-         clip-path="url(#c)"
-         mask="url(#b)"
-         transform="translate(-21.999996,-126)"
-         id="g161686"
-         style="fill:#222222;fill-opacity:1">
-        <path
-           d="m 580.9375,215.75 v -2.1875 l 4.21875,-1.12891 2.34375,0.59375 2.38672,-0.66797 3.74219,1 v 2.45313 z m 0,0"
-           fill="#474747"
-           id="path161684"
-           style="fill:#222222;fill-opacity:1" />
-      </g>
       <g
          id="g162636"
          transform="translate(28,4)">
@@ -2901,12 +2817,10 @@
     </g>
     <path
        d="m 43.033303,203.73279 h 41.533393 c 3.276685,0 5.933304,2.65662 5.933304,5.9333 v 47.46661 c 0,3.27668 -2.656619,5.93321 -5.933304,5.93321 H 43.033303 C 39.756619,263.06591 37.1,260.40929 37.1,257.1327 v -47.46661 c 0,-3.27668 2.656619,-5.9333 5.933303,-5.9333 z"
-       fill="url(#a)"
        id="path11"
        style="fill:url(#a-5);stroke-width:0.741665" />
     <path
        d="m 43.033303,179.99993 h 41.533393 c 3.276685,0 5.933304,2.65671 5.933304,5.93331 v 62.30009 c 0,3.27668 -2.656619,5.9333 -5.933304,5.9333 H 43.033303 c -3.276684,0 -5.933303,-2.65671 -5.933303,-5.9333 v -62.30009 c 0,-3.27669 2.656619,-5.93331 5.933303,-5.93331 z"
-       fill="url(#b)"
        id="path12"
        style="fill:url(#b-3);stroke-width:0.741665" />
     <path
@@ -2942,8 +2856,7 @@
        d="m 44,28 c -2.2148,0 -4,1.7852 -4,4 v 2 c 0,-2.2148 1.7852,-4 4,-4 h 56 c 2.2148,0 4,1.7852 4,4 v -2 c 0,-2.2148 -1.7852,-4 -4,-4 z"
        id="path19"
        transform="matrix(0.74166529,0,0,0.74166529,10.40018,162.20029)"
-       mask="url(#mask2)"
-       clip-path="url(#clipPath4)" />
+       style="fill:#000000;fill-opacity:0.5" />
     <path
        d="m 80.117038,251.1999 h 2.966667 v 2.96636 h -2.966667 z"
        fill="#5e5c64"
